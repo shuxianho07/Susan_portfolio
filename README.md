@@ -151,7 +151,7 @@ The entire game engine is hand-rolled — no libraries, no build tools. All spri
 
 ##  Running Locally
 
-Prerequisites: Node.js with npm, plus Python 3 for the static game server.
+Prerequisites: Node.js 24 with npm, plus Python 3 for the static game server.
 
 ```bash
 # Install the React portfolio dependencies using the committed lockfile.
@@ -167,7 +167,7 @@ python3 -m http.server 8000
 For React development with hot reload and direct subroute support, run this in another terminal:
 
 ```bash
-npm --prefix fallback-app run dev -- --host 0.0.0.0 --port 5173 --strictPort
+npm --prefix fallback-app run dev -- --host 127.0.0.1 --port 5173 --strictPort
 ```
 
 The game runs on port 8000; the React development app uses `/quick-links/` on port 5173. Python's static server does not implement the Vercel rewrite rules, so use Vite for direct React subroutes. Both services are needed when moving between the game and the React development app; the built app on port 8000 links back to the game directly.
