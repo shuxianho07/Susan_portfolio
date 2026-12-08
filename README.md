@@ -16,7 +16,7 @@
 - **Portfolio Overlays** — Interactive hotspots reveal enhanced Skills, Work Experience, Projects, and About sections
   - **Skills** — 8 technical skills with descriptions + embedded resume PDF preview & download
   - **Experience** — Professional timeline with 3 roles (Edtech, City of Markham, Adobe) featuring impact metrics, achievement bullets, and key technologies
-  - **Projects** — 3-column responsive grid showcasing Flight Predictor, Futures Analysis, and Financial Reporting systems with GitHub links
+  - **Projects** — 3-column responsive grid showcasing FlightJournal, Futures Analysis, and Financial Reporting systems with GitHub links
 - **Day / Night Mode** — Toggle between `Luminos` (day) and `Nox` (night) themes
 - **Mobile-Friendly** — Touch controls for left, right, and jump on mobile devices
 - **Organic Scrapbook Aesthetic** — Hand-drawn parchment borders, Caveat cursive headings, and warm color palette throughout all portfolio sections
@@ -100,9 +100,9 @@ Professional timeline with 3 major roles:
 ### My Projects
 Responsive 3-column grid featuring:
 
-1. **Flight Ticket Predictor** — ML-powered price forecasting
-   - Random Forest with **85% accuracy**, ONNX optimization, .NET REST API
-   - Automated weekly retraining pipeline with <100ms inference latency
+1. **FlightJournal** — Historical fare comparisons and manual quote tracking
+   - Compares entered fares with published U.S. historical averages; no live fare fetching
+   - .NET 10 REST API and a separate experimental YYZ–CUN ONNX Buy/Wait demo
    - [View on GitHub](https://github.com/shuxianho07/Flight-Ticket-Predictor)
 
 2. **Futures Market Analysis Model** — High-frequency trading analytics
@@ -110,9 +110,9 @@ Responsive 3-column grid featuring:
    - Seaborn dashboards reducing manual monitoring by **75%**
    - [View on GitHub](https://github.com/shuxianho07/Futures-Market-Analysis-Model)
 
-3. **Automated Financial Reporting System** — Enterprise reporting automation
-   - Handles **10K+ daily transactions**, reduced report generation from **6 hours to 30 minutes**
-   - ≥99% accuracy with anomaly detection, Power BI dashboards, Docker deployment
+3. **Automated Financial Reporting System** — Reporting automation prototype
+   - Processes 10,000+ synthetic daily transactions
+   - Uses SQL views for validation and Power BI for reporting
    - [View on GitHub](https://github.com/shuxianho07/Automated-Financial-Reporting)
 
 ---
