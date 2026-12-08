@@ -1,12 +1,12 @@
 export const projects = [
   {
-    title: 'Flight Ticket Predictor',
+    title: 'FlightJournal',
     role: 'Machine Learning & Backend',
-    summary: 'Trained a Random Forest model on historical flight data to predict price movements with 85% accuracy, exported to ONNX for optimized runtime performance.',
+    summary: 'Compare entered fares with published U.S. historical averages and track your own comparable quotes. No mode fetches live fares.',
     impact: [
-      'Built a .NET 8 REST API backend serving predictions with ≥100ms inference latency.',
-      'Integrated automated weekly data pipeline to refresh and retrain the model.',
-      'Containerized in Docker for reliable deployment.'
+      'Built a REST API targeting .NET 10.',
+      'Included an experimental YYZ–CUN Buy/Wait demo using ONNX.',
+      'Kept the experimental model separate from historical fare comparisons.'
     ],
     tags: ['Python', 'C#', 'ONNX', 'Docker', 'REST API'],
     github: 'https://github.com/shuxianho07/Flight-Ticket-Predictor',
@@ -28,11 +28,10 @@ export const projects = [
   {
     title: 'Automated Financial Reporting System',
     role: 'Automation & BI',
-    summary: 'Automated end-to-end financial reporting for 10K+ daily transactions across multiple business units.',
+    summary: 'Built a reporting automation prototype using 10,000+ synthetic daily transactions.',
     impact: [
-      'Reduced report generation time from 6 hours to under 30 minutes.',
-      'Implemented data validation and anomaly detection routines ensuring ≥99% accuracy.',
-      'Developed dynamic Power BI dashboards and automated reports deployed in Docker containers.'
+      'Used SQL views to validate and flag discrepancies in the demo data.',
+      'Visualized the validated reporting data in Power BI.'
     ],
     tags: ['VBA', 'SQL', 'Excel', 'Power BI', 'Docker'],
     github: 'https://github.com/shuxianho07/Automated-Financial-Reporting',
